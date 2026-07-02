@@ -1,0 +1,7 @@
+services:
+  flask-app:
+    build: .
+    container_name: task1-flask-app
+    ports:
+      - "5000:5000"
+    restart: unless-stopped
